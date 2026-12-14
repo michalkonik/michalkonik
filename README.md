@@ -14,7 +14,7 @@ The agents, courses and tools below are the ones I use.
 
 ## Agents
 
-- **[bounties-hunter](https://github.com/michalkonik/bounties-hunter)**: runs multi-hour, self-improving penetration tests against a target you own or may test, on local models only. Every finding needs a deterministic proof before it counts.
+- **[redloom](https://github.com/michalkonik/redloom)**: runs multi-hour, self-improving penetration tests against a target you own or may test, on local models only. Every finding needs a deterministic proof before it counts.
 - **[local-browser-agent](https://github.com/michalkonik/local-browser-agent)**: a local model drives a real Chrome from a plain instruction, then writes a report. Paying, posting and deleting need approval.
 - **[autonomous-deal-hunter](https://github.com/michalkonik/autonomous-deal-hunter)**: watches used-hardware listings and estimates resale profit. It never buys.
 
