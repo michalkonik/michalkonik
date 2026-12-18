@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" width="1000" height="440" role="img" aria-label="4x AMD Radeon AI PRO R9700 128 GB VRAM Local LLM Rig Blueprint">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#141923"/>
+    </linearGradient>
+    <linearGradient id="crimsonBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ed1c24"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+    <linearGradient id="amberBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <linearGradient id="slateBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer frame -->
+  <rect x="1" y="1" width="998" height="438" rx="14" fill="url(#bg)" stroke="#2b3240" stroke-width="1.5"/>
+  <!-- Top crimson accent strip -->
+  <rect x="1" y="1" width="998" height="4" rx="2" fill="url(#crimsonBar)"/>
+
+  <!-- Header -->
+  <text x="28" y="38" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700">4x AMD RADEON AI PRO R9700 · 128 GB VRAM WORKSTATION</text>
+  <text x="28" y="58" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Ryzen 7 9700X (performance) · 128 GB DDR5-5200 · ROCm 7.2.4 · Mesa RADV · Linux 7.0 (iommu=pt, pcie_aspm=off, runpm=0)</text>
+  <rect x="822" y="20" width="150" height="26" rx="6" fill="#211216" stroke="#ed1c24" stroke-width="1"/>
+  <text x="897" y="37" text-anchor="middle" fill="#ff6b6b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">ZERO CLOUD APIs</text>
+
+  <line x1="28" y1="74" x2="972" y2="74" stroke="#242c38" stroke-width="1"/>
+
+  <!-- LEFT PANEL: HARDWARE & OVERDRIVE -->
+  <text x="28" y="100" fill="#ff6b6b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">GPU TOPOLOGY &amp; OVERDRIVE (gfx1201 / RDNA 4)</text>
+
+  <!-- GPU 0 -->
+  <rect x="28" y="114" width="205" height="68" rx="8" fill="#161b22" stroke="#ed1c24" stroke-width="1.2"/>
+  <text x="40" y="135" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700">GPU 0 · R9700 32 GB</text>
+  <text x="40" y="153" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">PCIe Gen5 x8 · 28.5 GB/s</text>
+  <text x="40" y="170" fill="#fbbf24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Group: gpu02 (Primary)</text>
+
+  <!-- GPU 2 -->
+  <rect x="245" y="114" width="205" height="68" rx="8" fill="#161b22" stroke="#ed1c24" stroke-width="1.2"/>
+  <text x="257" y="135" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700">GPU 2 · R9700 32 GB</text>
+  <text x="257" y="153" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">PCIe Gen5 x8 · 28.5 GB/s</text>
+  <text x="257" y="170" fill="#fbbf24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Group: gpu02 (Primary)</text>
+
+  <!-- GPU 1 -->
+  <rect x="28" y="194" width="205" height="68" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="40" y="215" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700">GPU 1 · R9700 32 GB</text>
+  <text x="40" y="233" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">PCIe Gen5 x4 · 14.4 GB/s</text>
+  <text x="40" y="250" fill="#9ca3af" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Group: gpu13 (Co-run)</text>
+
+  <!-- GPU 3 -->
+  <rect x="245" y="194" width="205" height="68" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="257" y="215" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700">GPU 3 · R9700 32 GB</text>
+  <text x="257" y="233" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">PCIe Gen5 x4 · 14.4 GB/s</text>
+  <text x="257" y="250" fill="#9ca3af" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Group: gpu13 (Co-run)</text>
+
+  <!-- OverDrive & System Box -->
+  <rect x="28" y="276" width="422" height="136" rx="8" fill="#11161f" stroke="#242c38" stroke-width="1"/>
+  <text x="42" y="298" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">TUNING PROFILE (gpu-tuning.service)</text>
+  <text x="42" y="320" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">• Power Cap:   250 W / card · DPM COMPUTE (idx 5)</text>
+  <text x="42" y="340" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">• OverDrive:   MCLK 1350 MHz (+7.2% BW, bit-exact)</text>
+  <text x="42" y="360" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">• Undervolt:   VDDGFX -40 mV · 32 GB Large BAR x4</text>
+  <text x="42" y="380" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">• Bandwidth:   ~2,340 GB/s aggregate effective</text>
+  <text x="42" y="400" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">• Config IaC:  github.com/michalkonik/local-llm-rig-config</text>
+
+  <!-- Vertical divider -->
+  <line x1="472" y1="90" x2="472" y2="416" stroke="#242c38" stroke-width="1"/>
+
+  <!-- RIGHT PANEL: LIVE INFERENCE HIERARCHY -->
+  <text x="494" y="100" fill="#fbbf24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">LIVE SERVING HIERARCHY (llama-swap :8080 · VENDOR SAMPLING)</text>
+
+  <!-- Model 1: DeepSeek -->
+  <rect x="494" y="114" width="478" height="68" rx="8" fill="#161b22" stroke="#2b3240" stroke-width="1"/>
+  <text x="508" y="134" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700">1. DeepSeek-V4.1-Flash-1214 (748B MoE · IQ1_M + DSpark)</text>
+  <text x="508" y="151" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Project Maya maya-ds4 · 4-GPU TP=4 · 32k ctx · 99.9% VRAM hit</text>
+  <rect x="508" y="160" width="210" height="10" rx="5" fill="url(#crimsonBar)"/>
+  <text x="728" y="170" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">101 chat / 123-131 code tok/s</text>
+
+  <!-- Model 2: Mistral -->
+  <rect x="494" y="192" width="478" height="68" rx="8" fill="#161b22" stroke="#2b3240" stroke-width="1"/>
+  <text x="508" y="212" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700">2. Mistral 5 Nano 95B (6.7B active · MXFP4 + MTP)</text>
+  <text x="508" y="229" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Project Maya maya-nemochonk · 4-GPU TP=4 · 262k ctx · 18s load</text>
+  <rect x="508" y="238" width="270" height="10" rx="5" fill="url(#slateBar)"/>
+  <text x="788" y="248" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">159 chat / 175 code tok/s</text>
+
+  <!-- Model 3: Qwen3.8 -->
+  <rect x="494" y="270" width="478" height="68" rx="8" fill="#161b22" stroke="#2b3240" stroke-width="1"/>
+  <text x="508" y="290" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700">3. Qwen3.8-Flash-Next (IQR-V4 · Daily Driver)</text>
+  <text x="508" y="307" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Radiance 2.9.0 · 2-GPU dual-x8 (0,2) · 200k ctx · 1.57s TTFT</text>
+  <rect x="508" y="316" width="335" height="10" rx="5" fill="url(#amberBar)"/>
+  <text x="852" y="326" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">226 / 283 tok/s</text>
+
+  <!-- Model 4: Qwen4 Co-run -->
+  <rect x="494" y="348" width="478" height="64" rx="8" fill="#161b22" stroke="#2b3240" stroke-width="1"/>
+  <text x="508" y="368" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700">+ Qwen4-35B-A3B (Co-runs on GPUs 1,3 alongside Qwen3.8)</text>
+  <text x="508" y="385" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Radiance 2.9.0 · IQ8R-V4 + DFlash2 + cvec · 262k ctx · 1.03s TTFT</text>
+  <rect x="508" y="394" width="325" height="10" rx="5" fill="#d97706"/>
+  <text x="842" y="404" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">281 x1 / 698 x4</text>
+</svg>
