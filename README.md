@@ -26,7 +26,7 @@ I believe local, open-source LLMs running on hardware you own are the best defen
 | Repository | What It Does |
 |---|---|
 | [**amd-inference-optimization-playbook**](https://github.com/michalkonik/amd-inference-optimization-playbook) | Field-tested **AMD Radeon (ROCm / RDNA 4 / `gfx1201` / Vulkan)** optimization playbook, tag-searchable hypothesis ledger, and model cases (`DeepSeek-V4.1`, `Mistral 5 Nano`, `Qwen3.8`, `Qwen4-35B`, `Gemma 4`). Clone the root directly as an agent skill (`SKILL.md`). |
-| [**local-llm-rig-config**](https://github.com/michalkonik/local-llm-rig-config) | Live, symlinked configuration for the 4× R9700 rig (`llama-swap`, Radiance, Project Maya, `gpu-tuning.sh`, systemd, sysctl) with idempotent `install.sh` — zero secrets. |
+| [**local-llm-rig-config**](https://github.com/michalkonik/local-llm-rig-config) | Live, symlinked configuration for the 4× R9700 rig (`llama-swap`, Radiance, Project Maya, `gpu-tuning.sh`, systemd, sysctl) + full [`MODELS.md`](https://github.com/michalkonik/local-llm-rig-config/blob/main/MODELS.md) serving hierarchy & decision guide — zero secrets. |
 | [**local-llm-perf-bench**](https://github.com/michalkonik/local-llm-perf-bench) | Engine-neutral client-side streaming decode & 16K long-context benchmark harness (`bench_stream.py`) for AMD ROCm / Vulkan servers. |
 | [**local-llm-bench-results**](https://github.com/michalkonik/local-llm-bench-results) | Raw JSON benchmark archive and A/B measurements behind every number in the playbook. |
 | [**local-llm-quality-bench**](https://github.com/michalkonik/local-llm-quality-bench) | `qbench`: bilingual PL/EN quality evaluation suite for local open-weight models. |
